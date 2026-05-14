@@ -1,0 +1,44 @@
+# KiCad
+*.kicad_prl
+*-backups/
+*.bak
+_autosave-*
+*.tmp
+*.cache
+fp-info-cache
+*.lck
+*.000
+~*.lock
+*.kicad_pcb-bak
+
+# IDE / editor
+.history/
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (helper scripts)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# KiCad build outputs (regenerable)
+*.gbr
+*.gbl
+*.gbs
+*.gtl
+*.gts
+*.gto
+*.gtp
+*.drl
+*.xnc
+gerbers/
+fab/
+production/

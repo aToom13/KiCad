@@ -1,0 +1,6423 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "00000000-0000-4000-8000-000000000001")
+	(paper "A2")
+	(title_block
+		(title "SAFE-ROVER Carrier Board")
+		(date "2026-05-12")
+		(rev "sense-realistic-bts7960-1")
+		(company "TEKNOFEST 2026 IKA Team")
+		(comment 1 "Real BTS7960 module wiring documentation + current sense")
+		(comment 2 "6 driver modules x 2 sense outputs = 12 sense channels")
+	)
+	(lib_symbols
+		(symbol "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -30 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+				(at 0 30 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "BTS7960 43A H-bridge motor driver module with logic, sense, and power terminals"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BTS7960_MOTOR_DRIVER_MODULE_0_1"
+				(rectangle
+					(start -16 26)
+					(end 16 -24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -16 0) (xy 16 0)
+					)
+					(stroke
+						(width 0.15)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BTS7960_MOTOR_DRIVER_MODULE_1_1"
+				(pin input line
+					(at -24 20 0)
+					(length 8)
+					(name "RPWM"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -24 16 0)
+					(length 8)
+					(name "LPWM"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -24 12 0)
+					(length 8)
+					(name "R_EN"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -24 8 0)
+					(length 8)
+					(name "L_EN"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 24 6 180)
+					(length 8)
+					(name "R_IS"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 24 2 180)
+					(length 8)
+					(name "L_IS"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -24 -16 0)
+					(length 8)
+					(name "VCC"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -24 -20 0)
+					(length 8)
+					(name "GND"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 24 -8 180)
+					(length 8)
+					(name "B+"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 24 -12 180)
+					(length 8)
+					(name "B-"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 24 -16 180)
+					(length 8)
+					(name "M+"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 24 -20 180)
+					(length 8)
+					(name "M-"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SAFE_ROVER:CD74HC4067_16CH"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 -35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CD74HC4067_16CH_ANALOG_MUX"
+				(at 0 35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/cd74hc4067.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "16-channel analog multiplexer for current sense signals"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CD74HC4067_16CH_0_1"
+				(rectangle
+					(start -12 32)
+					(end 12 -32)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "CD74HC4067_16CH_1_1"
+				(pin passive line
+					(at -20 19.05 0)
+					(length 8)
+					(name "C0"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 16.51 0)
+					(length 8)
+					(name "C1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 13.97 0)
+					(length 8)
+					(name "C2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 11.43 0)
+					(length 8)
+					(name "C3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 8.89 0)
+					(length 8)
+					(name "C4"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 6.35 0)
+					(length 8)
+					(name "C5"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 3.81 0)
+					(length 8)
+					(name "C6"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 1.27 0)
+					(length 8)
+					(name "C7"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -1.27 0)
+					(length 8)
+					(name "C8"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -3.81 0)
+					(length 8)
+					(name "C9"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -6.35 0)
+					(length 8)
+					(name "C10"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -8.89 0)
+					(length 8)
+					(name "C11"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -11.43 0)
+					(length 8)
+					(name "C12"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -13.97 0)
+					(length 8)
+					(name "C13"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -16.51 0)
+					(length 8)
+					(name "C14"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20 -19.05 0)
+					(length 8)
+					(name "C15"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 0 180)
+					(length 8)
+					(name "COM"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 20.32 180)
+					(length 8)
+					(name "S0"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 17.78 180)
+					(length 8)
+					(name "S1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 15.24 180)
+					(length 8)
+					(name "S2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 12.7 180)
+					(length 8)
+					(name "S3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 10.16 180)
+					(length 8)
+					(name "INH"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 -22.86 180)
+					(length 8)
+					(name "VCC"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 -25.4 180)
+					(length 8)
+					(name "GND"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20 -27.94 180)
+					(length 8)
+					(name "VEE"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SAFE_ROVER:C_H"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 -2.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 2.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_H_0_1"
+				(polyline
+					(pts
+						(xy -1 -1.5) (xy -1 1.5)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1 -1.5) (xy 1 1.5)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_H_1_1"
+				(pin passive line
+					(at -5 0 0)
+					(length 4)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5 0 180)
+					(length 4)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SAFE_ROVER:R_H"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 -2.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 2.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_H_0_1"
+				(rectangle
+					(start -2.5 1.2)
+					(end 2.5 -1.2)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_H_1_1"
+				(pin passive line
+					(at -5 0 0)
+					(length 2.5)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5 0 180)
+					(length 2.5)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 15 32)
+		(end 155 104)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000001")
+	)
+	(rectangle
+		(start 160 32)
+		(end 300 104)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000002")
+	)
+	(rectangle
+		(start 305 32)
+		(end 445 104)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000003")
+	)
+	(rectangle
+		(start 15 167)
+		(end 155 239)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000004")
+	)
+	(rectangle
+		(start 160 167)
+		(end 300 239)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000005")
+	)
+	(rectangle
+		(start 305 167)
+		(end 445 239)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000006")
+	)
+	(rectangle
+		(start 455 70)
+		(end 590 240)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000007")
+	)
+	(rectangle
+		(start 15 282)
+		(end 590 352)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50000000-0000-4000-8000-000000000008")
+	)
+	(text "M1 BTS7960 DRIVER + CURRENT SENSE"
+		(exclude_from_sim no)
+		(at 18 36 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000011")
+	)
+	(text "M2 BTS7960 DRIVER + CURRENT SENSE"
+		(exclude_from_sim no)
+		(at 163 36 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000012")
+	)
+	(text "M3 BTS7960 DRIVER + CURRENT SENSE"
+		(exclude_from_sim no)
+		(at 308 36 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000013")
+	)
+	(text "M4 BTS7960 DRIVER + CURRENT SENSE"
+		(exclude_from_sim no)
+		(at 18 171 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000014")
+	)
+	(text "M5 BTS7960 DRIVER + CURRENT SENSE"
+		(exclude_from_sim no)
+		(at 163 171 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000015")
+	)
+	(text "M6 BTS7960 DRIVER + CURRENT SENSE"
+		(exclude_from_sim no)
+		(at 308 171 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000016")
+	)
+	(text "CD74HC4067 CURRENT SENSE MUX"
+		(exclude_from_sim no)
+		(at 458 75 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000017")
+	)
+	(text "external +24V motor bus"
+		(exclude_from_sim no)
+		(at 458 248 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000018")
+	)
+	(text "external motor power GND"
+		(exclude_from_sim no)
+		(at 458 252 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-000000000019")
+	)
+	(text "M+/M- go to motor terminals"
+		(exclude_from_sim no)
+		(at 458 256 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-00000000001a")
+	)
+	(text "ISENSE_OUT -> ESP32 GPIO34 / ADC1. Keep 0-3V3."
+		(exclude_from_sim no)
+		(at 520 148 0)
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-00000000001b")
+	)
+	(text "MUX_S0..MUX_S3 control source is handled outside this sheet."
+		(exclude_from_sim no)
+		(at 458 232 0)
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-00000000001c")
+	)
+	(text "SENSE NOTES\n- There are 6 BTS7960 motor driver modules, not 12.\n- Each BTS7960 has two current sense outputs: R_IS and L_IS.\n- Therefore this sheet handles 12 sense channels from 6 drivers.\n- BTS7960 modules are the same external driver modules documented in motors.kicad_sch; this sheet focuses on R_IS/L_IS sensing and muxing.\n- BTS7960 logic pins are shown with real nets: RPWM, LPWM, R_EN, L_EN, VCC, GND.\n- BTS7960 motor power pins are shown as external wiring: B+ = external +24V motor bus, B- = external motor GND, M+/M- = motor terminals.\n- High-current motor wiring is external. Do not route motor current through carrier PCB.\n- R_IS/L_IS are RC-filtered and routed to CD74HC4067.\n- CD74HC4067 is powered from +3V3 to protect ESP32 ADC range.\n- ISENSE_OUT goes to ESP32 GPIO34 / ADC1 input.\n- MUX_S0..MUX_S3 control source is handled outside this sheet.\n- Verify BTS7960 R_IS/L_IS behavior; add burden/pull-up/divider/clamp if required.\n- All mux inputs and ISENSE_OUT must stay within 0–3V3."
+		(exclude_from_sim no)
+		(at 17.526 293.624 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left)
+		)
+		(uuid "50000000-0000-4000-8000-00000000001d")
+	)
+	(wire
+		(pts
+			(xy 35 50) (xy 41 50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000001")
+	)
+	(wire
+		(pts
+			(xy 35 54) (xy 41 54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000002")
+	)
+	(wire
+		(pts
+			(xy 35 58) (xy 41 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000003")
+	)
+	(wire
+		(pts
+			(xy 35 62) (xy 41 62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000004")
+	)
+	(wire
+		(pts
+			(xy 35 86) (xy 41 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000005")
+	)
+	(wire
+		(pts
+			(xy 35 90) (xy 41 90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000006")
+	)
+	(wire
+		(pts
+			(xy 89 64) (xy 103 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000000d")
+	)
+	(wire
+		(pts
+			(xy 113 64) (xy 123 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000000e")
+	)
+	(wire
+		(pts
+			(xy 133 64) (xy 139 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000000f")
+	)
+	(wire
+		(pts
+			(xy 89 68) (xy 103 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000010")
+	)
+	(wire
+		(pts
+			(xy 113 68) (xy 123 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000011")
+	)
+	(wire
+		(pts
+			(xy 133 68) (xy 139 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000012")
+	)
+	(wire
+		(pts
+			(xy 89 78) (xy 140 78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000019")
+	)
+	(wire
+		(pts
+			(xy 89 82) (xy 140 82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000001a")
+	)
+	(wire
+		(pts
+			(xy 89 86) (xy 140 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000001b")
+	)
+	(wire
+		(pts
+			(xy 89 90) (xy 140 90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000001c")
+	)
+	(wire
+		(pts
+			(xy 165 50) (xy 186 50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000021")
+	)
+	(wire
+		(pts
+			(xy 165 54) (xy 186 54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000022")
+	)
+	(wire
+		(pts
+			(xy 165 58) (xy 186 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000023")
+	)
+	(wire
+		(pts
+			(xy 165 62) (xy 186 62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000024")
+	)
+	(wire
+		(pts
+			(xy 165 86) (xy 186 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000025")
+	)
+	(wire
+		(pts
+			(xy 165 90) (xy 186 90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000026")
+	)
+	(wire
+		(pts
+			(xy 234 64) (xy 248 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000002d")
+	)
+	(wire
+		(pts
+			(xy 258 64) (xy 268 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000002e")
+	)
+	(wire
+		(pts
+			(xy 278 64) (xy 284 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000002f")
+	)
+	(wire
+		(pts
+			(xy 234 68) (xy 248 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000030")
+	)
+	(wire
+		(pts
+			(xy 258 68) (xy 268 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000031")
+	)
+	(wire
+		(pts
+			(xy 278 68) (xy 284 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000032")
+	)
+	(wire
+		(pts
+			(xy 234 78) (xy 285 78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000039")
+	)
+	(wire
+		(pts
+			(xy 234 82) (xy 285 82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000003a")
+	)
+	(wire
+		(pts
+			(xy 234 86) (xy 285 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000003b")
+	)
+	(wire
+		(pts
+			(xy 234 90) (xy 285 90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000003c")
+	)
+	(wire
+		(pts
+			(xy 310 50) (xy 331 50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000041")
+	)
+	(wire
+		(pts
+			(xy 310 54) (xy 331 54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000042")
+	)
+	(wire
+		(pts
+			(xy 310 58) (xy 331 58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000043")
+	)
+	(wire
+		(pts
+			(xy 310 62) (xy 331 62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000044")
+	)
+	(wire
+		(pts
+			(xy 310 86) (xy 331 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000045")
+	)
+	(wire
+		(pts
+			(xy 310 90) (xy 331 90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000046")
+	)
+	(wire
+		(pts
+			(xy 379 64) (xy 393 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000004d")
+	)
+	(wire
+		(pts
+			(xy 403 64) (xy 413 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000004e")
+	)
+	(wire
+		(pts
+			(xy 423 64) (xy 429 64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000004f")
+	)
+	(wire
+		(pts
+			(xy 379 68) (xy 393 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000050")
+	)
+	(wire
+		(pts
+			(xy 403 68) (xy 413 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000051")
+	)
+	(wire
+		(pts
+			(xy 423 68) (xy 429 68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000052")
+	)
+	(wire
+		(pts
+			(xy 379 78) (xy 430 78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000059")
+	)
+	(wire
+		(pts
+			(xy 379 82) (xy 430 82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000005a")
+	)
+	(wire
+		(pts
+			(xy 379 86) (xy 430 86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000005b")
+	)
+	(wire
+		(pts
+			(xy 379 90) (xy 430 90)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000005c")
+	)
+	(wire
+		(pts
+			(xy 35 185) (xy 41 185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000061")
+	)
+	(wire
+		(pts
+			(xy 35 189) (xy 41 189)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000062")
+	)
+	(wire
+		(pts
+			(xy 35 193) (xy 41 193)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000063")
+	)
+	(wire
+		(pts
+			(xy 35 197) (xy 41 197)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000064")
+	)
+	(wire
+		(pts
+			(xy 35 221) (xy 41 221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000065")
+	)
+	(wire
+		(pts
+			(xy 35 225) (xy 41 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000066")
+	)
+	(wire
+		(pts
+			(xy 89 199) (xy 103 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000006d")
+	)
+	(wire
+		(pts
+			(xy 113 199) (xy 123 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000006e")
+	)
+	(wire
+		(pts
+			(xy 133 199) (xy 139 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000006f")
+	)
+	(wire
+		(pts
+			(xy 89 203) (xy 103 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000070")
+	)
+	(wire
+		(pts
+			(xy 113 203) (xy 123 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000071")
+	)
+	(wire
+		(pts
+			(xy 133 203) (xy 139 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000072")
+	)
+	(wire
+		(pts
+			(xy 89 213) (xy 140 213)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000079")
+	)
+	(wire
+		(pts
+			(xy 89 217) (xy 140 217)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000007a")
+	)
+	(wire
+		(pts
+			(xy 89 221) (xy 140 221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000007b")
+	)
+	(wire
+		(pts
+			(xy 89 225) (xy 140 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000007c")
+	)
+	(wire
+		(pts
+			(xy 165 185) (xy 186 185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000081")
+	)
+	(wire
+		(pts
+			(xy 165 189) (xy 186 189)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000082")
+	)
+	(wire
+		(pts
+			(xy 165 193) (xy 186 193)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000083")
+	)
+	(wire
+		(pts
+			(xy 165 197) (xy 186 197)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000084")
+	)
+	(wire
+		(pts
+			(xy 165 221) (xy 186 221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000085")
+	)
+	(wire
+		(pts
+			(xy 165 225) (xy 186 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000086")
+	)
+	(wire
+		(pts
+			(xy 234 199) (xy 248 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000008d")
+	)
+	(wire
+		(pts
+			(xy 258 199) (xy 268 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000008e")
+	)
+	(wire
+		(pts
+			(xy 278 199) (xy 284 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000008f")
+	)
+	(wire
+		(pts
+			(xy 234 203) (xy 248 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000090")
+	)
+	(wire
+		(pts
+			(xy 258 203) (xy 268 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000091")
+	)
+	(wire
+		(pts
+			(xy 278 203) (xy 284 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000092")
+	)
+	(wire
+		(pts
+			(xy 234 213) (xy 285 213)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-000000000099")
+	)
+	(wire
+		(pts
+			(xy 234 217) (xy 285 217)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000009a")
+	)
+	(wire
+		(pts
+			(xy 234 221) (xy 285 221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000009b")
+	)
+	(wire
+		(pts
+			(xy 234 225) (xy 285 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-00000000009c")
+	)
+	(wire
+		(pts
+			(xy 310 185) (xy 331 185)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a1")
+	)
+	(wire
+		(pts
+			(xy 310 189) (xy 331 189)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a2")
+	)
+	(wire
+		(pts
+			(xy 310 193) (xy 331 193)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a3")
+	)
+	(wire
+		(pts
+			(xy 310 197) (xy 331 197)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a4")
+	)
+	(wire
+		(pts
+			(xy 310 221) (xy 331 221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a5")
+	)
+	(wire
+		(pts
+			(xy 310 225) (xy 331 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a6")
+	)
+	(wire
+		(pts
+			(xy 379 199) (xy 393 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000ad")
+	)
+	(wire
+		(pts
+			(xy 403 199) (xy 413 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000ae")
+	)
+	(wire
+		(pts
+			(xy 423 199) (xy 429 199)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000af")
+	)
+	(wire
+		(pts
+			(xy 379 203) (xy 393 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b0")
+	)
+	(wire
+		(pts
+			(xy 403 203) (xy 413 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b1")
+	)
+	(wire
+		(pts
+			(xy 423 203) (xy 429 203)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b2")
+	)
+	(wire
+		(pts
+			(xy 379 213) (xy 430 213)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b9")
+	)
+	(wire
+		(pts
+			(xy 379 217) (xy 430 217)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000ba")
+	)
+	(wire
+		(pts
+			(xy 379 221) (xy 430 221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000bb")
+	)
+	(wire
+		(pts
+			(xy 379 225) (xy 430 225)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000bc")
+	)
+	(wire
+		(pts
+			(xy 510 155) (xy 535 155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54000000-0000-4000-8000-000000000039")
+	)
+	(wire
+		(pts
+			(xy 545 155) (xy 560 155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54000000-0000-4000-8000-00000000003a")
+	)
+	(wire
+		(pts
+			(xy 570 155) (xy 578 155)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54000000-0000-4000-8000-00000000003b")
+	)
+	(label "M1_RPWM_5V"
+		(at 35 50 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000007")
+	)
+	(label "M1_LPWM_5V"
+		(at 35 54 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000008")
+	)
+	(label "MOTOR_EN_5V"
+		(at 35 58 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000009")
+	)
+	(label "MOTOR_EN_5V"
+		(at 35 62 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000000a")
+	)
+	(label "+5V"
+		(at 35 86 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000000b")
+	)
+	(label "GND"
+		(at 35 90 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000000c")
+	)
+	(label "M1_R_IS_RAW"
+		(at 94 64 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000013")
+	)
+	(label "M1_R_IS_F"
+		(at 118 64 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000014")
+	)
+	(label "GND"
+		(at 139 64 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000015")
+	)
+	(label "M1_L_IS_RAW"
+		(at 94 68 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000016")
+	)
+	(label "M1_L_IS_F"
+		(at 118 68 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000017")
+	)
+	(label "GND"
+		(at 139 68 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000018")
+	)
+	(label "EXTERNAL_24V_MOTOR_BUS"
+		(at 140 78 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000001d")
+	)
+	(label "EXTERNAL_MOTOR_GND"
+		(at 140 82 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000001e")
+	)
+	(label "M1_MOTOR_PLUS"
+		(at 140 86 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000001f")
+	)
+	(label "M1_MOTOR_MINUS"
+		(at 140 90 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000020")
+	)
+	(label "M2_RPWM_5V"
+		(at 165 50 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000027")
+	)
+	(label "M2_LPWM_5V"
+		(at 165 54 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000028")
+	)
+	(label "MOTOR_EN_5V"
+		(at 165 58 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000029")
+	)
+	(label "MOTOR_EN_5V"
+		(at 165 62 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000002a")
+	)
+	(label "+5V"
+		(at 165 86 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000002b")
+	)
+	(label "GND"
+		(at 165 90 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000002c")
+	)
+	(label "M2_R_IS_RAW"
+		(at 239 64 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000033")
+	)
+	(label "M2_R_IS_F"
+		(at 263 64 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000034")
+	)
+	(label "GND"
+		(at 284 64 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000035")
+	)
+	(label "M2_L_IS_RAW"
+		(at 239 68 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000036")
+	)
+	(label "M2_L_IS_F"
+		(at 263 68 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000037")
+	)
+	(label "GND"
+		(at 284 68 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000038")
+	)
+	(label "EXTERNAL_24V_MOTOR_BUS"
+		(at 285 78 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000003d")
+	)
+	(label "EXTERNAL_MOTOR_GND"
+		(at 285 82 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000003e")
+	)
+	(label "M2_MOTOR_PLUS"
+		(at 285 86 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000003f")
+	)
+	(label "M2_MOTOR_MINUS"
+		(at 285 90 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000040")
+	)
+	(label "M3_RPWM_5V"
+		(at 310 50 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000047")
+	)
+	(label "M3_LPWM_5V"
+		(at 310 54 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000048")
+	)
+	(label "MOTOR_EN_5V"
+		(at 310 58 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000049")
+	)
+	(label "MOTOR_EN_5V"
+		(at 310 62 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000004a")
+	)
+	(label "+5V"
+		(at 310 86 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000004b")
+	)
+	(label "GND"
+		(at 310 90 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000004c")
+	)
+	(label "M3_R_IS_RAW"
+		(at 384 64 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000053")
+	)
+	(label "M3_R_IS_F"
+		(at 408 64 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000054")
+	)
+	(label "GND"
+		(at 429 64 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000055")
+	)
+	(label "M3_L_IS_RAW"
+		(at 384 68 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000056")
+	)
+	(label "M3_L_IS_F"
+		(at 408 68 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000057")
+	)
+	(label "GND"
+		(at 429 68 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000058")
+	)
+	(label "EXTERNAL_24V_MOTOR_BUS"
+		(at 430 78 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000005d")
+	)
+	(label "EXTERNAL_MOTOR_GND"
+		(at 430 82 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000005e")
+	)
+	(label "M3_MOTOR_PLUS"
+		(at 430 86 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000005f")
+	)
+	(label "M3_MOTOR_MINUS"
+		(at 430 90 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000060")
+	)
+	(label "M4_RPWM_5V"
+		(at 35 185 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000067")
+	)
+	(label "M4_LPWM_5V"
+		(at 35 189 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000068")
+	)
+	(label "MOTOR_EN_5V"
+		(at 35 193 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000069")
+	)
+	(label "MOTOR_EN_5V"
+		(at 35 197 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000006a")
+	)
+	(label "+5V"
+		(at 35 221 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000006b")
+	)
+	(label "GND"
+		(at 35 225 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000006c")
+	)
+	(label "M4_R_IS_RAW"
+		(at 94 199 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000073")
+	)
+	(label "M4_R_IS_F"
+		(at 118 199 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000074")
+	)
+	(label "GND"
+		(at 139 199 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000075")
+	)
+	(label "M4_L_IS_RAW"
+		(at 94 203 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000076")
+	)
+	(label "M4_L_IS_F"
+		(at 118 203 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000077")
+	)
+	(label "GND"
+		(at 139 203 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000078")
+	)
+	(label "EXTERNAL_24V_MOTOR_BUS"
+		(at 140 213 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000007d")
+	)
+	(label "EXTERNAL_MOTOR_GND"
+		(at 140 217 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000007e")
+	)
+	(label "M4_MOTOR_PLUS"
+		(at 140 221 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000007f")
+	)
+	(label "M4_MOTOR_MINUS"
+		(at 140 225 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000080")
+	)
+	(label "M5_RPWM_5V"
+		(at 165 185 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000087")
+	)
+	(label "M5_LPWM_5V"
+		(at 165 189 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000088")
+	)
+	(label "MOTOR_EN_5V"
+		(at 165 193 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-000000000089")
+	)
+	(label "MOTOR_EN_5V"
+		(at 165 197 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000008a")
+	)
+	(label "+5V"
+		(at 165 221 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000008b")
+	)
+	(label "GND"
+		(at 165 225 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-00000000008c")
+	)
+	(label "M5_R_IS_RAW"
+		(at 239 199 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000093")
+	)
+	(label "M5_R_IS_F"
+		(at 263 199 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000094")
+	)
+	(label "GND"
+		(at 284 199 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000095")
+	)
+	(label "M5_L_IS_RAW"
+		(at 239 203 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000096")
+	)
+	(label "M5_L_IS_F"
+		(at 263 203 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000097")
+	)
+	(label "GND"
+		(at 284 203 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-000000000098")
+	)
+	(label "EXTERNAL_24V_MOTOR_BUS"
+		(at 285 213 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000009d")
+	)
+	(label "EXTERNAL_MOTOR_GND"
+		(at 285 217 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000009e")
+	)
+	(label "M5_MOTOR_PLUS"
+		(at 285 221 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-00000000009f")
+	)
+	(label "M5_MOTOR_MINUS"
+		(at 285 225 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a0")
+	)
+	(label "M6_RPWM_5V"
+		(at 310 185 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a7")
+	)
+	(label "M6_LPWM_5V"
+		(at 310 189 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a8")
+	)
+	(label "MOTOR_EN_5V"
+		(at 310 193 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000a9")
+	)
+	(label "MOTOR_EN_5V"
+		(at 310 197 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000aa")
+	)
+	(label "+5V"
+		(at 310 221 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000ab")
+	)
+	(label "GND"
+		(at 310 225 180)
+		(effects
+			(font
+				(size 0.58 0.58)
+			)
+			(justify right)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000ac")
+	)
+	(label "M6_R_IS_RAW"
+		(at 384 199 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b3")
+	)
+	(label "M6_R_IS_F"
+		(at 408 199 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b4")
+	)
+	(label "GND"
+		(at 429 199 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b5")
+	)
+	(label "M6_L_IS_RAW"
+		(at 384 203 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b6")
+	)
+	(label "M6_L_IS_F"
+		(at 408 203 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b7")
+	)
+	(label "GND"
+		(at 429 203 0)
+		(effects
+			(font
+				(size 0.55 0.55)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000b8")
+	)
+	(label "EXTERNAL_24V_MOTOR_BUS"
+		(at 430 213 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000bd")
+	)
+	(label "EXTERNAL_MOTOR_GND"
+		(at 430 217 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000be")
+	)
+	(label "M6_MOTOR_PLUS"
+		(at 430 221 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000bf")
+	)
+	(label "M6_MOTOR_MINUS"
+		(at 430 225 0)
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left)
+		)
+		(uuid "52000000-0000-4000-8000-0000000000c0")
+	)
+	(label "M1_R_IS_F"
+		(at 470 135.95 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000021")
+	)
+	(label "M1_L_IS_F"
+		(at 470 138.49 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000022")
+	)
+	(label "M2_R_IS_F"
+		(at 470 141.03 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000023")
+	)
+	(label "M2_L_IS_F"
+		(at 470 143.57 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000024")
+	)
+	(label "M3_R_IS_F"
+		(at 470 146.11 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000025")
+	)
+	(label "M3_L_IS_F"
+		(at 470 148.65 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000026")
+	)
+	(label "M4_R_IS_F"
+		(at 470 151.19 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000027")
+	)
+	(label "M4_L_IS_F"
+		(at 470 153.73 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000028")
+	)
+	(label "M5_R_IS_F"
+		(at 470 156.27 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000029")
+	)
+	(label "M5_L_IS_F"
+		(at 470 158.81 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000002a")
+	)
+	(label "M6_R_IS_F"
+		(at 470 161.35 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000002b")
+	)
+	(label "M6_L_IS_F"
+		(at 470 163.89 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000002c")
+	)
+	(label "SPARE_C12"
+		(at 470 166.43 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000002d")
+	)
+	(label "SPARE_C13"
+		(at 470 168.97 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000002e")
+	)
+	(label "SPARE_C14"
+		(at 470 171.51 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000002f")
+	)
+	(label "SPARE_C15"
+		(at 470 174.05 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-000000000030")
+	)
+	(label "MUX_S0"
+		(at 510 134.68 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000031")
+	)
+	(label "MUX_S1"
+		(at 510 137.22 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000032")
+	)
+	(label "MUX_S2"
+		(at 510 139.76 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000033")
+	)
+	(label "MUX_S3"
+		(at 510 142.3 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000034")
+	)
+	(label "GND"
+		(at 510 144.84 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000035")
+	)
+	(label "+3V3"
+		(at 510 177.86 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000036")
+	)
+	(label "GND"
+		(at 510 180.4 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000037")
+	)
+	(label "GND"
+		(at 510 182.94 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-000000000038")
+	)
+	(label "ISENSE_MUX_COM"
+		(at 512 155 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-00000000003c")
+	)
+	(label "ISENSE_OUT"
+		(at 550 155 0)
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-00000000003d")
+	)
+	(label "GND"
+		(at 578 155 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-00000000003e")
+	)
+	(label "+3V3"
+		(at 535 204 180)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify right)
+		)
+		(uuid "54000000-0000-4000-8000-00000000004a")
+	)
+	(label "GND"
+		(at 545 204 0)
+		(effects
+			(font
+				(size 0.65 0.65)
+			)
+			(justify left)
+		)
+		(uuid "54000000-0000-4000-8000-00000000004b")
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE")
+		(at 65 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+				(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "51000000-0000-4000-8000-000000000001")
+		(property "Reference" "U_M1_BTS7960"
+			(at 65 39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+			(at 65 42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 65 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 65 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 65 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51000000-0000-4000-8000-000000000002")
+		)
+		(pin "2"
+			(uuid "51000000-0000-4000-8000-000000000003")
+		)
+		(pin "3"
+			(uuid "51000000-0000-4000-8000-000000000004")
+		)
+		(pin "4"
+			(uuid "51000000-0000-4000-8000-000000000005")
+		)
+		(pin "5"
+			(uuid "51000000-0000-4000-8000-000000000006")
+		)
+		(pin "6"
+			(uuid "51000000-0000-4000-8000-000000000007")
+		)
+		(pin "7"
+			(uuid "51000000-0000-4000-8000-000000000008")
+		)
+		(pin "8"
+			(uuid "51000000-0000-4000-8000-000000000009")
+		)
+		(pin "9"
+			(uuid "51000000-0000-4000-8000-00000000000a")
+		)
+		(pin "10"
+			(uuid "51000000-0000-4000-8000-00000000000b")
+		)
+		(pin "11"
+			(uuid "51000000-0000-4000-8000-00000000000c")
+		)
+		(pin "12"
+			(uuid "51000000-0000-4000-8000-00000000000d")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_M1_BTS7960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE")
+		(at 210 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+				(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "51000000-0000-4000-8000-000000000011")
+		(property "Reference" "U_M2_BTS7960"
+			(at 210 39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+			(at 210 42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51000000-0000-4000-8000-000000000012")
+		)
+		(pin "2"
+			(uuid "51000000-0000-4000-8000-000000000013")
+		)
+		(pin "3"
+			(uuid "51000000-0000-4000-8000-000000000014")
+		)
+		(pin "4"
+			(uuid "51000000-0000-4000-8000-000000000015")
+		)
+		(pin "5"
+			(uuid "51000000-0000-4000-8000-000000000016")
+		)
+		(pin "6"
+			(uuid "51000000-0000-4000-8000-000000000017")
+		)
+		(pin "7"
+			(uuid "51000000-0000-4000-8000-000000000018")
+		)
+		(pin "8"
+			(uuid "51000000-0000-4000-8000-000000000019")
+		)
+		(pin "9"
+			(uuid "51000000-0000-4000-8000-00000000001a")
+		)
+		(pin "10"
+			(uuid "51000000-0000-4000-8000-00000000001b")
+		)
+		(pin "11"
+			(uuid "51000000-0000-4000-8000-00000000001c")
+		)
+		(pin "12"
+			(uuid "51000000-0000-4000-8000-00000000001d")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_M2_BTS7960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE")
+		(at 355 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+				(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "51000000-0000-4000-8000-000000000021")
+		(property "Reference" "U_M3_BTS7960"
+			(at 355 39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+			(at 355 42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355 70 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51000000-0000-4000-8000-000000000022")
+		)
+		(pin "2"
+			(uuid "51000000-0000-4000-8000-000000000023")
+		)
+		(pin "3"
+			(uuid "51000000-0000-4000-8000-000000000024")
+		)
+		(pin "4"
+			(uuid "51000000-0000-4000-8000-000000000025")
+		)
+		(pin "5"
+			(uuid "51000000-0000-4000-8000-000000000026")
+		)
+		(pin "6"
+			(uuid "51000000-0000-4000-8000-000000000027")
+		)
+		(pin "7"
+			(uuid "51000000-0000-4000-8000-000000000028")
+		)
+		(pin "8"
+			(uuid "51000000-0000-4000-8000-000000000029")
+		)
+		(pin "9"
+			(uuid "51000000-0000-4000-8000-00000000002a")
+		)
+		(pin "10"
+			(uuid "51000000-0000-4000-8000-00000000002b")
+		)
+		(pin "11"
+			(uuid "51000000-0000-4000-8000-00000000002c")
+		)
+		(pin "12"
+			(uuid "51000000-0000-4000-8000-00000000002d")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_M3_BTS7960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE")
+		(at 65 205 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+				(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "51000000-0000-4000-8000-000000000031")
+		(property "Reference" "U_M4_BTS7960"
+			(at 65 174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+			(at 65 177 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 65 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 65 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 65 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51000000-0000-4000-8000-000000000032")
+		)
+		(pin "2"
+			(uuid "51000000-0000-4000-8000-000000000033")
+		)
+		(pin "3"
+			(uuid "51000000-0000-4000-8000-000000000034")
+		)
+		(pin "4"
+			(uuid "51000000-0000-4000-8000-000000000035")
+		)
+		(pin "5"
+			(uuid "51000000-0000-4000-8000-000000000036")
+		)
+		(pin "6"
+			(uuid "51000000-0000-4000-8000-000000000037")
+		)
+		(pin "7"
+			(uuid "51000000-0000-4000-8000-000000000038")
+		)
+		(pin "8"
+			(uuid "51000000-0000-4000-8000-000000000039")
+		)
+		(pin "9"
+			(uuid "51000000-0000-4000-8000-00000000003a")
+		)
+		(pin "10"
+			(uuid "51000000-0000-4000-8000-00000000003b")
+		)
+		(pin "11"
+			(uuid "51000000-0000-4000-8000-00000000003c")
+		)
+		(pin "12"
+			(uuid "51000000-0000-4000-8000-00000000003d")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_M4_BTS7960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE")
+		(at 210 205 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+				(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "51000000-0000-4000-8000-000000000041")
+		(property "Reference" "U_M5_BTS7960"
+			(at 210 174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+			(at 210 177 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 210 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51000000-0000-4000-8000-000000000042")
+		)
+		(pin "2"
+			(uuid "51000000-0000-4000-8000-000000000043")
+		)
+		(pin "3"
+			(uuid "51000000-0000-4000-8000-000000000044")
+		)
+		(pin "4"
+			(uuid "51000000-0000-4000-8000-000000000045")
+		)
+		(pin "5"
+			(uuid "51000000-0000-4000-8000-000000000046")
+		)
+		(pin "6"
+			(uuid "51000000-0000-4000-8000-000000000047")
+		)
+		(pin "7"
+			(uuid "51000000-0000-4000-8000-000000000048")
+		)
+		(pin "8"
+			(uuid "51000000-0000-4000-8000-000000000049")
+		)
+		(pin "9"
+			(uuid "51000000-0000-4000-8000-00000000004a")
+		)
+		(pin "10"
+			(uuid "51000000-0000-4000-8000-00000000004b")
+		)
+		(pin "11"
+			(uuid "51000000-0000-4000-8000-00000000004c")
+		)
+		(pin "12"
+			(uuid "51000000-0000-4000-8000-00000000004d")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_M5_BTS7960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:BTS7960_MOTOR_DRIVER_MODULE")
+		(at 355 205 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+				(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "51000000-0000-4000-8000-000000000051")
+		(property "Reference" "U_M6_BTS7960"
+			(at 355 174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Value" "BTS7960_43A_HBRIDGE_MODULE"
+			(at 355 177 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355 205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51000000-0000-4000-8000-000000000052")
+		)
+		(pin "2"
+			(uuid "51000000-0000-4000-8000-000000000053")
+		)
+		(pin "3"
+			(uuid "51000000-0000-4000-8000-000000000054")
+		)
+		(pin "4"
+			(uuid "51000000-0000-4000-8000-000000000055")
+		)
+		(pin "5"
+			(uuid "51000000-0000-4000-8000-000000000056")
+		)
+		(pin "6"
+			(uuid "51000000-0000-4000-8000-000000000057")
+		)
+		(pin "7"
+			(uuid "51000000-0000-4000-8000-000000000058")
+		)
+		(pin "8"
+			(uuid "51000000-0000-4000-8000-000000000059")
+		)
+		(pin "9"
+			(uuid "51000000-0000-4000-8000-00000000005a")
+		)
+		(pin "10"
+			(uuid "51000000-0000-4000-8000-00000000005b")
+		)
+		(pin "11"
+			(uuid "51000000-0000-4000-8000-00000000005c")
+		)
+		(pin "12"
+			(uuid "51000000-0000-4000-8000-00000000005d")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_M6_BTS7960")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 108 64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000001")
+		(property "Reference" "R_M1_R_IS_SER"
+			(at 108 61.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 108 66.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 108 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 108 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 108 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000002")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000003")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M1_R_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 128 64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000004")
+		(property "Reference" "C_M1_R_IS_FILT"
+			(at 128 61.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 128 66.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000005")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000006")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M1_R_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 108 68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000007")
+		(property "Reference" "R_M1_L_IS_SER"
+			(at 108 65.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 108 70.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 108 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 108 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 108 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000008")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000009")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M1_L_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 128 68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-00000000000a")
+		(property "Reference" "C_M1_L_IS_FILT"
+			(at 128 65.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 128 70.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-00000000000b")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-00000000000c")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M1_L_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 253 64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000011")
+		(property "Reference" "R_M2_R_IS_SER"
+			(at 253 61.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 253 66.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 253 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 253 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 253 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000012")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000013")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M2_R_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 273 64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000014")
+		(property "Reference" "C_M2_R_IS_FILT"
+			(at 273 61.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 273 66.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000015")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000016")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M2_R_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 253 68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000017")
+		(property "Reference" "R_M2_L_IS_SER"
+			(at 253 65.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 253 70.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 253 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 253 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 253 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000018")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000019")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M2_L_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 273 68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-00000000001a")
+		(property "Reference" "C_M2_L_IS_FILT"
+			(at 273 65.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 273 70.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-00000000001b")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-00000000001c")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M2_L_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 398 64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000021")
+		(property "Reference" "R_M3_R_IS_SER"
+			(at 398 61.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 398 66.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 398 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 398 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 398 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000022")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000023")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M3_R_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 418 64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000024")
+		(property "Reference" "C_M3_R_IS_FILT"
+			(at 418 61.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 418 66.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 418 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 418 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 418 64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000025")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000026")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M3_R_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 398 68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000027")
+		(property "Reference" "R_M3_L_IS_SER"
+			(at 398 65.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 398 70.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 398 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 398 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 398 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000028")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000029")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M3_L_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 418 68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-00000000002a")
+		(property "Reference" "C_M3_L_IS_FILT"
+			(at 418 65.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 418 70.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 418 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 418 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 418 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-00000000002b")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-00000000002c")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M3_L_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 108 199 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000031")
+		(property "Reference" "R_M4_R_IS_SER"
+			(at 108 196.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 108 201.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 108 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 108 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 108 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000032")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000033")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M4_R_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 128 199 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000034")
+		(property "Reference" "C_M4_R_IS_FILT"
+			(at 128 196.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 128 201.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000035")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000036")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M4_R_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 108 203 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000037")
+		(property "Reference" "R_M4_L_IS_SER"
+			(at 108 200.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 108 205.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 108 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 108 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 108 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000038")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000039")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M4_L_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 128 203 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-00000000003a")
+		(property "Reference" "C_M4_L_IS_FILT"
+			(at 128 200.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 128 205.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-00000000003b")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-00000000003c")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M4_L_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 253 199 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000041")
+		(property "Reference" "R_M5_R_IS_SER"
+			(at 253 196.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 253 201.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 253 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 253 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 253 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000042")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000043")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M5_R_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 273 199 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000044")
+		(property "Reference" "C_M5_R_IS_FILT"
+			(at 273 196.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 273 201.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000045")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000046")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M5_R_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 253 203 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000047")
+		(property "Reference" "R_M5_L_IS_SER"
+			(at 253 200.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 253 205.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 253 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 253 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 253 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000048")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000049")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M5_L_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 273 203 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-00000000004a")
+		(property "Reference" "C_M5_L_IS_FILT"
+			(at 273 200.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 273 205.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 273 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-00000000004b")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-00000000004c")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M5_L_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 398 199 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000051")
+		(property "Reference" "R_M6_R_IS_SER"
+			(at 398 196.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 398 201.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 398 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 398 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 398 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000052")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000053")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M6_R_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 418 199 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000054")
+		(property "Reference" "C_M6_R_IS_FILT"
+			(at 418 196.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 418 201.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 418 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 418 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 418 199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000055")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000056")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M6_R_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 398 203 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-000000000057")
+		(property "Reference" "R_M6_L_IS_SER"
+			(at 398 200.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "1k_TBD"
+			(at 398 205.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 398 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 398 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 398 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-000000000058")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-000000000059")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_M6_L_IS_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 418 203 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53000000-0000-4000-8000-00000000005a")
+		(property "Reference" "C_M6_L_IS_FILT"
+			(at 418 200.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 418 205.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.45 0.45)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 418 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 418 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 418 203 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53000000-0000-4000-8000-00000000005b")
+		)
+		(pin "2"
+			(uuid "53000000-0000-4000-8000-00000000005c")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_M6_L_IS_FILT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:CD74HC4067_16CH")
+		(at 490 155 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54000000-0000-4000-8000-000000000001")
+		(property "Reference" "U_IS_MUX"
+			(at 490 118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "CD74HC4067_16CH_ANALOG_MUX"
+			(at 490 121 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.7 0.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 490 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54000000-0000-4000-8000-000000000002")
+		)
+		(pin "2"
+			(uuid "54000000-0000-4000-8000-000000000003")
+		)
+		(pin "3"
+			(uuid "54000000-0000-4000-8000-000000000004")
+		)
+		(pin "4"
+			(uuid "54000000-0000-4000-8000-000000000005")
+		)
+		(pin "5"
+			(uuid "54000000-0000-4000-8000-000000000006")
+		)
+		(pin "6"
+			(uuid "54000000-0000-4000-8000-000000000007")
+		)
+		(pin "7"
+			(uuid "54000000-0000-4000-8000-000000000008")
+		)
+		(pin "8"
+			(uuid "54000000-0000-4000-8000-000000000009")
+		)
+		(pin "9"
+			(uuid "54000000-0000-4000-8000-00000000000a")
+		)
+		(pin "10"
+			(uuid "54000000-0000-4000-8000-00000000000b")
+		)
+		(pin "11"
+			(uuid "54000000-0000-4000-8000-00000000000c")
+		)
+		(pin "12"
+			(uuid "54000000-0000-4000-8000-00000000000d")
+		)
+		(pin "13"
+			(uuid "54000000-0000-4000-8000-00000000000e")
+		)
+		(pin "14"
+			(uuid "54000000-0000-4000-8000-00000000000f")
+		)
+		(pin "15"
+			(uuid "54000000-0000-4000-8000-000000000010")
+		)
+		(pin "16"
+			(uuid "54000000-0000-4000-8000-000000000011")
+		)
+		(pin "17"
+			(uuid "54000000-0000-4000-8000-000000000012")
+		)
+		(pin "18"
+			(uuid "54000000-0000-4000-8000-000000000013")
+		)
+		(pin "19"
+			(uuid "54000000-0000-4000-8000-000000000014")
+		)
+		(pin "20"
+			(uuid "54000000-0000-4000-8000-000000000015")
+		)
+		(pin "21"
+			(uuid "54000000-0000-4000-8000-000000000016")
+		)
+		(pin "22"
+			(uuid "54000000-0000-4000-8000-000000000017")
+		)
+		(pin "23"
+			(uuid "54000000-0000-4000-8000-000000000018")
+		)
+		(pin "24"
+			(uuid "54000000-0000-4000-8000-000000000019")
+		)
+		(pin "25"
+			(uuid "54000000-0000-4000-8000-00000000001a")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "U_IS_MUX")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:R_H")
+		(at 540 155 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54000000-0000-4000-8000-000000000041")
+		(property "Reference" "R_ISENSE_OUT_SER"
+			(at 540 152.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Value" "100R_TBD"
+			(at 540 157.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 540 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 540 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 540 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54000000-0000-4000-8000-000000000042")
+		)
+		(pin "2"
+			(uuid "54000000-0000-4000-8000-000000000043")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "R_ISENSE_OUT_SER")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 565 155 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54000000-0000-4000-8000-000000000044")
+		(property "Reference" "C_ISENSE_OUT"
+			(at 565 152.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Value" "10nF_TBD"
+			(at 565 157.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 565 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 565 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 565 155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54000000-0000-4000-8000-000000000045")
+		)
+		(pin "2"
+			(uuid "54000000-0000-4000-8000-000000000046")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_ISENSE_OUT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SAFE_ROVER:C_H")
+		(at 540 204 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54000000-0000-4000-8000-000000000047")
+		(property "Reference" "C_MUX_100N"
+			(at 540 201.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 540 206.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.6 0.6)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 540 204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 540 204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 540 204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54000000-0000-4000-8000-000000000048")
+		)
+		(pin "2"
+			(uuid "54000000-0000-4000-8000-000000000049")
+		)
+		(instances
+			(project "sense"
+				(path "/00000000-0000-4000-8000-000000000001"
+					(reference "C_MUX_100N")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
